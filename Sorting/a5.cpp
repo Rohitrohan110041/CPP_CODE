@@ -36,7 +36,7 @@ int main()
 // Working of Insertion Sort:
 // 1. Start from the second element of the array because the first element is considered already sorted.
 // 2. Store the current element in a variable called key.
-// 3. Compare the key with the elements before it.
+// 3. Compare the key with the elements before it.git add Sorting/a4.cpp
 // 4. If the previous element is greater than the key, shift the bigger element one position to the right.
 // 5. Continue shifting bigger elements until the correct position for the key is found.
 // 6. Insert the key into that correct position.
