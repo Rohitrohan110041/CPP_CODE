@@ -36,9 +36,6 @@ int main()
 
 
 // Bubble Sort is a simple comparison-based sorting algorithm used to arrange elements in ascending or descending order.
-
 // It works by repeatedly comparing two adjacent elements and swapping them if they are in the wrong order.
-
 // In ascending order, if the left element is greater than the right element, we swap them.
-
 // Main concept: After every complete pass, the largest unsorted element moves to its correct position at the end of the array.
