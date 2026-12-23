@@ -25,3 +25,9 @@ int main()
     }
     return 0;
 }
+
+// Selection Sort is a comparison-based sorting algorithm. It divides the array into two parts: sorted and unsorted.
+// In every iteration, it finds the minimum element from the unsorted part and swaps it with the first element of the unsorted part. 
+// This process continues until the complete array is sorted.
+
+// Selection Sort TC: O(n²) (Best, Average, and Worst Case).
